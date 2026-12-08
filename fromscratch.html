@@ -9,6 +9,7 @@
     <!-- Requirement 2.4: original stylesheet; no Bootstrap CSS or JavaScript. -->
     <link rel="stylesheet" href="css/fromscratch.css">
     <script src="js/graph-navigation.js" defer></script>
+    <script src="js/shoe-value-charts.js" defer></script>
 </head>
 <body id="top">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -63,7 +64,62 @@
             </div>
         </section>
         <section class="section wrap" id="data" aria-labelledby="data-title">
-            <div class="section-heading"><div><p class="eyebrow">Explore the data</p><h2 id="data-title">The retail picture.</h2></div><p>Explore this public retail dashboard by Pradeep Kumar G. This is an outside example, not my personal eBay sales data.</p></div>
+            <div class="section-heading">
+                <div><p class="eyebrow">The value of a cleanup</p><h2 id="data-title">Same shoes. Better presentation.</h2></div>
+                <p>What could cleaning add to a pair’s resale value? Compare uncleaned and cleaned sale prices in this illustrative scenario.</p>
+            </div>
+            <p class="sample-note"><strong>Illustrative sample data.</strong> All prices below are made up to demonstrate the comparison. These are not actual sales. Added sale value is before cleaning costs, selling fees, shipping, and labor.</p>
+            <div class="shoe-chart-controls" id="shoe-chart-controls" hidden>
+                <label for="shoe-style">Compare a shoe style</label>
+                <select id="shoe-style">
+                    <option value="all">All shoe styles</option>
+                    <option value="running">Running shoes</option>
+                    <option value="leather">Leather sneakers</option>
+                    <option value="canvas">Canvas sneakers</option>
+                    <option value="basketball">Basketball shoes</option>
+                    <option value="skate">Skate shoes</option>
+                </select>
+            </div>
+            <div class="shoe-stats" aria-label="Average illustrative prices for the selected shoe styles">
+                <div><span>Uncleaned average</span><strong id="shoe-before">$29.00</strong></div>
+                <div><span>Cleaned average</span><strong id="shoe-after">$50.40</strong></div>
+                <div><span>Average added value</span><strong id="shoe-gain">+$21.40</strong></div>
+            </div>
+            <div class="shoe-charts" id="shoe-charts" hidden>
+                <figure class="shoe-chart" aria-labelledby="price-chart-title">
+                    <figcaption><h3 id="price-chart-title">Uncleaned vs. cleaned</h3><p>Illustrative sale price per pair (USD)</p></figcaption>
+                    <div class="chart-legend"><span><i class="legend-before" aria-hidden="true"></i>Uncleaned</span><span><i class="legend-after" aria-hidden="true"></i>Cleaned</span></div>
+                    <div class="shoe-price-rows" id="shoe-price-rows"></div>
+                    <p class="chart-scale">Shared scale: $0 to $80 per pair.</p>
+                </figure>
+                <figure class="shoe-chart" aria-labelledby="gain-chart-title">
+                    <figcaption><h3 id="gain-chart-title">What cleaning adds</h3><p>Cleaned price minus uncleaned price (USD)</p></figcaption>
+                    <div class="chart-legend"><span><i class="legend-gain" aria-hidden="true"></i>Added sale value</span></div>
+                    <div class="shoe-gain-rows" id="shoe-gain-rows"></div>
+                    <p class="chart-scale">Shared scale: $0 to $30 added per pair.</p>
+                </figure>
+            </div>
+            <p class="shoe-takeaway" id="shoe-takeaway">Across these sample styles, cleaning adds an average of $21.40 to the sale price per pair.</p>
+            <p class="visually-hidden" id="shoe-chart-status" role="status" aria-live="polite"></p>
+            <details class="shoe-data-table">
+                <summary>View the illustrative data</summary>
+                <div class="data-table-scroll">
+                    <table>
+                        <caption>Made-up shoe resale prices in US dollars, before costs</caption>
+                        <thead><tr><th scope="col">Shoe style</th><th scope="col">Uncleaned</th><th scope="col">Cleaned</th><th scope="col">Added value</th></tr></thead>
+                        <tbody>
+                            <tr><th scope="row">Running shoes</th><td>$25</td><td>$45</td><td>+$20</td></tr>
+                            <tr><th scope="row">Leather sneakers</th><td>$35</td><td>$60</td><td>+$25</td></tr>
+                            <tr><th scope="row">Canvas sneakers</th><td>$18</td><td>$32</td><td>+$14</td></tr>
+                            <tr><th scope="row">Basketball shoes</th><td>$45</td><td>$75</td><td>+$30</td></tr>
+                            <tr><th scope="row">Skate shoes</th><td>$22</td><td>$40</td><td>+$18</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+            </details>
+            <details class="tableau-reference">
+                <summary>Additional interactive graph: Tableau retail example</summary>
+                <p class="tableau-reference-intro">This separate public dashboard by Pradeep Kumar G explores retail data. The shoe comparison above uses its own illustrative data; this dashboard does not contain those shoe prices.</p>
             <p class="interaction-note" id="graph-help">Scroll horizontally inside the panel to explore the dashboard.</p>
             <div class="graph-toolbar" id="graph-toolbar" hidden>
                 <div class="graph-modes" role="group" aria-label="Graph controls">
@@ -77,6 +133,7 @@
                 <iframe class="tableau-frame" src="https://public.tableau.com/views/RetailDashboardRegionalComparison/viz?:showVizHome=no&amp;:embed=true&amp;:toolbar=yes" title="Retail Dashboard Regional Comparison by Pradeep Kumar G, interactive Tableau visualization" loading="lazy" allowfullscreen></iframe>
             </div>
             <p class="source-note">Retail Dashboard | Regional Comparison by Pradeep Kumar G. <a href="https://public.tableau.com/app/profile/pradeepkumar.g/viz/RetailDashboardRegionalComparison/viz" target="_blank" rel="noopener noreferrer">Open the original on Tableau Public</a>.</p>
+            </details>
         </section>
         <!-- Requirements 3.3 and 2.6: links to the replaceable app and the professional pages. -->
         <section class="game-band" id="play" aria-labelledby="game-title">
