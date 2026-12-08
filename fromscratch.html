@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Corbin Marler’s hobby: finding secondhand clothes and shoes, cleaning them up, and reselling them on eBay.">
+    <title>Secondhand, Second Chance | Corbin Marler</title>
+    <link rel="icon" href="assets/favicon.ico">
+    <!-- Requirement 2.4: original stylesheet; no Bootstrap CSS or JavaScript. -->
+    <link rel="stylesheet" href="css/fromscratch.css">
+    <script src="js/graph-navigation.js" defer></script>
+</head>
+<body id="top">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+        <nav class="navigation wrap" aria-label="Page navigation">
+            <a class="wordmark" href="#top">Secondhand<span> / </span>Second Chance</a>
+            <div class="nav-links"><a href="index.html">Professional site</a><a href="about.html">Résumé</a><a href="js/webapp.html">Play Dino Dash</a></div>
+        </nav>
+    </header>
+    <main id="main-content">
+        <!-- Requirements 2.3.2 and 2.4.4: original image and independently styled div blocks. -->
+        <div class="hero wrap">
+            <div class="hero-copy">
+                <p class="eyebrow">Corbin Marler / eBay reselling</p>
+                <h1>Good finds.<br>Second chances.</h1>
+                <p class="lead">I thrift clothes and shoes, clean them up, and list them on eBay for profit. A secondhand find is the start of the process.</p>
+                <a class="button" href="#process">See the process</a>
+            </div>
+            <div class="hero-art">
+                <img src="assets/img/resale-workbench.svg" width="960" height="800" alt="Illustration of a thrifted shirt, a cleaned sneaker, a brush, and a shipping box.">
+                <p class="image-caption">Find it. Clean it. Give it another life.</p>
+            </div>
+        </div>
+        <!-- Requirement 2.3.4: working anchors to sections on this page. -->
+        <nav class="jump-nav wrap" aria-label="Jump to a section"><a href="#process">The process</a><a href="#watch">Video tutorial</a><a href="#data">Explore the data</a><a href="#play">Take a break</a></nav>
+        <section class="section wrap process" id="process" aria-labelledby="process-title">
+            <div class="section-intro">
+                <p class="eyebrow">The process</p>
+                <h2 id="process-title">From thrift rack<br>to online listing.</h2>
+                <p>My hobby combines the search for a good find with the hands-on work of getting it ready to sell.</p>
+            </div>
+            <div class="process-list">
+                <!-- Requirement 2.3.1: unordered lists nested inside an ordered list. -->
+                <ol>
+                    <li><h3>Find the potential</h3><p>Start with secondhand pieces from thrift stores.</p><ul><li>Clothing</li><li>Shoes</li></ul></li>
+                    <li><h3>Put in the preparation</h3><p>Clean up each find and get it ready for a listing.</p><ul><li>Clean the clothing or shoes</li><li>Check the item’s condition</li></ul></li>
+                    <li><h3>Create the listing</h3><p>List the prepared item on eBay with the goal of reselling it for profit.</p></li>
+                </ol>
+            </div>
+        </section>
+        <!-- Requirement 2.3.3: the owner's chosen video embedded from YouTube. -->
+        <section class="watch-band" id="watch" aria-labelledby="watch-title">
+            <div class="section wrap">
+                <div class="section-heading">
+                    <div><p class="eyebrow">Watch &amp; learn</p><h2 id="watch-title">Want a visual tutorial?</h2></div>
+                    <p>Watch this video for a look at reselling clothes. It follows a reseller’s experience on Depop, another resale platform.</p>
+                </div>
+                <div class="video-frame">
+                    <iframe src="https://www.youtube-nocookie.com/embed/v4YQwYspzkc" title="I Tried Reselling Clothes For 1 Week (Depop)" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+                </div>
+                <p class="source-note"><a href="https://www.youtube.com/watch?v=v4YQwYspzkc" target="_blank" rel="noopener noreferrer">Watch on YouTube</a></p>
+            </div>
+        </section>
+        <section class="section wrap" id="data" aria-labelledby="data-title">
+            <div class="section-heading"><div><p class="eyebrow">Explore the data</p><h2 id="data-title">The retail picture.</h2></div><p>Explore this public retail dashboard by Pradeep Kumar G. This is an outside example, not my personal eBay sales data.</p></div>
+            <p class="interaction-note" id="graph-help">Scroll horizontally inside the panel to explore the dashboard.</p>
+            <div class="graph-toolbar" id="graph-toolbar" hidden>
+                <div class="graph-modes" role="group" aria-label="Graph controls">
+                    <button type="button" id="graph-pan" aria-controls="retail-graph" aria-pressed="true">Move view</button>
+                    <button type="button" id="graph-interact" aria-controls="retail-graph" aria-pressed="false">Use graph</button>
+                </div>
+                <span>Swipe left or right here to move the graph.</span>
+            </div>
+            <!-- Requirement 2.5: live interactive Tableau view, not a screenshot. -->
+            <div class="tableau-scroll" id="retail-graph" tabindex="0" role="region" aria-label="Interactive retail Tableau dashboard" aria-describedby="graph-help">
+                <iframe class="tableau-frame" src="https://public.tableau.com/views/RetailDashboardRegionalComparison/viz?:showVizHome=no&amp;:embed=true&amp;:toolbar=yes" title="Retail Dashboard Regional Comparison by Pradeep Kumar G, interactive Tableau visualization" loading="lazy" allowfullscreen></iframe>
+            </div>
+            <p class="source-note">Retail Dashboard | Regional Comparison by Pradeep Kumar G. <a href="https://public.tableau.com/app/profile/pradeepkumar.g/viz/RetailDashboardRegionalComparison/viz" target="_blank" rel="noopener noreferrer">Open the original on Tableau Public</a>.</p>
+        </section>
+        <!-- Requirements 3.3 and 2.6: links to the replaceable app and the professional pages. -->
+        <section class="game-band" id="play" aria-labelledby="game-title">
+            <div class="wrap game-content"><div><p class="eyebrow">A little off-topic fun</p><h2 id="game-title">Take a prehistoric break.</h2><p>Dino Dash is my AI-assisted web app. Jump over comets, duck under pterodactyls, and see how long you can last.</p></div><a class="button" href="js/webapp.html">Play Dino Dash</a></div>
+        </section>
+    </main>
+    <footer class="wrap site-footer"><p>© 2026 Corbin Marler</p><div class="social-links" aria-label="Social profiles">
+            <a href="https://www.instagram.com/corbin_marler04/" target="_blank" rel="noopener noreferrer" aria-label="Corbin Marler on Instagram (opens in a new tab)"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span>Instagram</span></a>
+            <a href="https://www.facebook.com/share/1Hku9cMQyD/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" aria-label="Corbin Marler on Facebook (opens in a new tab)"><svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M14 22v-9h3l.5-4H14V7c0-1.2.4-2 2-2h2V1.4C17.6 1.2 16.4 1 15 1c-3 0-5 1.8-5 5v3H7v4h3v9z"/></svg><span>Facebook</span></a>
+        </div><div><a href="index.html">Professional site</a><a href="#top">Back to top</a></div></footer>
+</body>
+</html>

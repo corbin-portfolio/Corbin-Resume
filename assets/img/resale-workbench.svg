@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="800" viewBox="0 0 960 800" role="img" aria-labelledby="title desc">
+<title id="title">A secondhand resale workbench</title>
+<desc id="desc">An illustration of a green shirt on a hanger, a cleaned sneaker, a brush, and a shipping box ready for an online listing.</desc>
+<rect width="960" height="800" fill="#e9eeeb"/>
+<circle cx="738" cy="176" r="138" fill="#d2dfd6"/>
+<path d="M0 610H960V800H0Z" fill="#c9d5ce"/>
+<path d="M78 183H525M110 183V610M493 183V610" stroke="#27493b" stroke-width="12" stroke-linecap="round"/>
+<path d="M305 212v-28c0-26 38-28 38-3 0 15-26 19-26 32l90 52H225Z" fill="none" stroke="#b27c4f" stroke-width="8" stroke-linejoin="round"/>
+<path d="m259 244-72 43-48 108 66 31 26-50-5 175h177l-5-175 26 50 66-31-48-108-72-43c-18 33-67 33-85 0Z" fill="#426b57" stroke="#27493b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M281 249c9 32 54 32 65 0" fill="none" stroke="#a8c6b0" stroke-width="5"/>
+<path d="M340 333h37v37c-16 15-25 15-37 0Z" fill="#345a48"/>
+<path d="M235 528h159" stroke="#72947b" stroke-width="4"/>
+<rect x="560" y="443" width="290" height="192" rx="5" fill="#bc8d5b"/>
+<path d="M560 443 618 398H818L850 443Z" fill="#d3ac7a"/>
+<path d="M698 404V443H721V635H692V443" fill="#e5cda5"/>
+<rect x="747" y="482" width="72" height="50" rx="3" fill="#fcfaf3"/>
+<path d="M759 493H805M759 504H789M759 515H801" stroke="#8b9c92" stroke-width="3"/>
+<ellipse cx="445" cy="671" rx="211" ry="27" fill="#abbfb0"/>
+<path d="M249 624c5-19 22-42 34-80l53 25 26-34 45 20c28 45 66 61 129 65 28 2 44 16 44 38H249Z" fill="#fbfaf4" stroke="#27493b" stroke-width="5" stroke-linejoin="round"/>
+<path d="M249 642H581V668H249Z" fill="#d8dfd6" stroke="#27493b" stroke-width="5"/>
+<path d="m368 562 22 7m-8 6 22 7m-7 6 22 7m-7 6 22 7" stroke="#b17b4c" stroke-width="7" stroke-linecap="round"/>
+<path d="m295 584 52 19 64 26h101" stroke="#6c8e79" stroke-width="10" fill="none" stroke-linecap="round"/>
+<rect x="667" y="656" width="106" height="25" rx="12" fill="#b17b4c" transform="rotate(-12 667 656)"/>
+<path d="M678 682v14m12-16v14m12-16v14m12-16v14m12-16v14m12-16v14m12-16v14m12-16v14" stroke="#27493b" stroke-width="5"/>
+<g fill="#b17b4c"><path d="m527 307 5 13 13 5-13 5-5 13-5-13-13-5 13-5Z"/><path d="m805 335 4 10 10 4-10 4-4 10-4-10-10-4 10-4Z"/></g>
+</svg>
